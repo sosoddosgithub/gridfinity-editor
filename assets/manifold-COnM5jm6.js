@@ -1,0 +1,1 @@
+var e=`/gridfinity-editor/assets/manifold-B_yLhOkb.wasm`;export{e as default};

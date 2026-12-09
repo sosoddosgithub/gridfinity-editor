@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <title>Gridfinity Editor Pro — render harness</title>
+    <style>html,body{background:#0f1318;height:100%;margin:0}canvas{display:block}</style>
+    <script type="module" crossorigin src="/gridfinity-editor/assets/render-BiuV2e20.js"></script>
+    <link rel="modulepreload" crossorigin href="/gridfinity-editor/assets/viewportThemes-DwY3oTzO.js">
+  </head>
+  <body>
+    <!--
+      Headless render harness for scripts/render-preset-images.mjs.
+      It builds a preset with the real Manifold kernel and renders it with the
+      editor's camera, lights and material tone — no UI, no artwork.
+      Not linked from the editor; robots are asked to stay away.
+    -->
+    <canvas id="stage"></canvas>
+  </body>
+</html>
